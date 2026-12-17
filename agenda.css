@@ -1,0 +1,57 @@
+:root {
+  --laranja: #f97316;
+  --laranja-escuro: #c2410c;
+  --laranja-claro: #ffedd5;
+  --laranja-medio: #fed7aa;
+}
+html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+body { background: #fff; overflow-x: hidden; }
+
+.navbar-agenda { background: var(--laranja); }
+.btn-nav {
+  background: #fff;
+  color: var(--laranja-escuro);
+  border: 1px solid #fff;
+  font-weight: 600;
+}
+
+/* Formulário: tons de laranja, sem sombras e sem hover nos campos */
+#formulario-box {
+  background: var(--laranja-claro);
+  border: 1px solid var(--laranja-medio);
+  border-radius: 8px;
+  box-shadow: none;
+}
+#formulario-box .form-control,
+#formulario-box .form-select {
+  background-color: #fff7ed;
+  border: 1px solid var(--laranja);
+  box-shadow: none;
+}
+#formulario-box .form-control:hover,
+#formulario-box .form-select:hover,
+#formulario-box .form-control:focus,
+#formulario-box .form-select:focus {
+  background-color: #fff7ed;
+  border-color: var(--laranja);
+  box-shadow: none;
+  outline: none;
+}
+#formulario-box label { color: var(--laranja-escuro); font-weight: 600; }
+.btn-laranja { background: var(--laranja); border-color: var(--laranja); color: #fff; }
+.btn-laranja:hover { background: var(--laranja-escuro); border-color: var(--laranja-escuro); color: #fff; }
+
+/* Área dos cards: 90% da página, borda laranja, fundo branco */
+#area-atividades {
+  width: 90%;
+  margin: 0 auto;
+  background: #fff;
+  border: 2px solid var(--laranja);
+  border-radius: 8px;
+}
+.card-atividade { border: 1px solid var(--laranja); background: #fff; }
+.card-atividade.concluida { border: 2px solid #198754; }
+.card-atividade.concluida .texto-atividade { text-decoration: line-through; color: #6c757d; }
+
+.contador { border: 1px solid var(--laranja-medio); border-radius: 8px; background: var(--laranja-claro); }
+footer { background: var(--laranja); color: #fff; }
